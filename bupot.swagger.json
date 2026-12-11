@@ -412,10 +412,8 @@
           },
           {
             "name": "nrpNip",
-            "in": "path",
+            "in": "query",
             "required": true,
-            "style": "simple",
-            "explode": false,
             "schema": {
               "pattern": "^(?=.{5,18}$)\\d+(/[Pp])?$",
               "type": "string"
