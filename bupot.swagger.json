@@ -390,7 +390,7 @@
         "x-auth-type": "None"
       }
     },
-    "/PesertaOld/Search/{tahun}/{nrpNip}": {
+    "/PesertaOld/Search/{tahun}": {
       "get": {
         "tags": [
           "PesertaOld"
